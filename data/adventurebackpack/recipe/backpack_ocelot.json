@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "ocelot",
+  "pattern": [
+    "FYF",
+    "YaY",
+    "FYF"
+  ],
+  "key": {
+    "F": "minecraft:cod",
+    "Y": "minecraft:yellow_wool",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "Y": "minecraft:yellow_dye",
+    "B": "minecraft:lapis_lazuli",
+    "R": "minecraft:red_dye",
+    "b": "minecraft:ink_sac",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "YIY",
+    "BSB",
+    "RbR"
+  ],
+  "result": {
+    "id": "adventurebackpack:machete_handle"
+  }
+}

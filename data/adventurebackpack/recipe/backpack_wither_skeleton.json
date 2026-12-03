@@ -1,0 +1,16 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "wither_skeleton",
+  "pattern": [
+    "BsB",
+    "SaS",
+    "CBC"
+  ],
+  "key": {
+    "B": "minecraft:bone",
+    "S": "minecraft:stone_sword",
+    "a": "adventurebackpack:adventure_backpack",
+    "C": "minecraft:coal",
+    "s": "minecraft:wither_skeleton_skull"
+  }
+}

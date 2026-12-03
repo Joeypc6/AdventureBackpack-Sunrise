@@ -1,0 +1,16 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "mooshroom",
+  "pattern": [
+    "SRL",
+    "BaB",
+    "LRS"
+  ],
+  "key": {
+    "R": "minecraft:red_mushroom",
+    "B": "minecraft:brown_mushroom",
+    "a": "adventurebackpack:adventure_backpack",
+    "S": "minecraft:mushroom_stew",
+    "L": "minecraft:mycelium"
+  }
+}

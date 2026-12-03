@@ -1,0 +1,27 @@
+{
+ "title": "itemGroup.adventurebackpack",
+ "icon": "adventurebackpack:machete",
+ "items": [
+  "adventurebackpack:machete",
+  "adventurebackpack:clockwork_crossbow",
+  "adventurebackpack:adventure_hat",
+  "adventurebackpack:adventure_suit",
+  "adventurebackpack:adventure_pants",
+  "adventurebackpack:piston_boots",
+  "adventurebackpack:copter_pack",
+  "adventurebackpack:coal_jetpack",
+  "adventurebackpack:adventure_backpack",
+  "adventurebackpack:sleeping_bag",
+  "adventurebackpack:backpack_tank",
+  "adventurebackpack:hose_head",
+  "adventurebackpack:machete_handle",
+  "adventurebackpack:copter_engine",
+  "adventurebackpack:copter_blades",
+  "adventurebackpack:inflatable_boat",
+  "adventurebackpack:inflatable_boat_motorized",
+  "adventurebackpack:hydro_blades",
+  "adventurebackpack:backpack_hose",
+  "adventurebackpack:melon_juice_bottle",
+  "adventurebackpack:block_camp_fire"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "template": "minecraft:iron_sword",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:max_damage": 500,
+  "minecraft:enchantable": {
+   "value": 10
+  },
+  "!minecraft:repairable": {},
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:attack_damage",
+    "amount": 6.2,
+    "id": "minecraft:base_attack_damage",
+    "operation": "add_value",
+    "slot": "mainhand"
+   }
+  ],
+  "minecraft:weapon": {
+   "item_damage_per_attack": 1
+  },
+  "minecraft:tool": {
+   "default_mining_speed": 0.5,
+   "damage_per_block": 1,
+   "rules": [
+    {
+     "blocks": "minecraft:melon",
+     "speed": 2.0
+    },
+    {
+     "blocks": "minecraft:cobweb",
+     "speed": 10.0
+    },
+    {
+     "blocks": "#minecraft:leaves",
+     "speed": 15.0
+    },
+    {
+     "blocks": "#adventurebackpack:machete_soft",
+     "speed": 12.0
+    },
+    {
+     "blocks": "#adventurebackpack:machete_wood",
+     "speed": 4.0
+    }
+   ]
+  }
+ }
+}

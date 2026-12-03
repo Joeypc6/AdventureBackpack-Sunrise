@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "snow",
+  "pattern": [
+    "III",
+    "SaS",
+    "sSs"
+  ],
+  "key": {
+    "I": "minecraft:ice",
+    "S": "minecraft:snow_block",
+    "s": "minecraft:snowball",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

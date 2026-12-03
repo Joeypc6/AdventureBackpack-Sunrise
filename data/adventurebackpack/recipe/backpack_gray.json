@@ -1,0 +1,13 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "gray",
+  "pattern": [
+    "XXX",
+    "XaX",
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:gray_wool",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

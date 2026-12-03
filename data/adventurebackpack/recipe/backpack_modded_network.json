@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "modded_network",
+  "pattern": [
+    "EEE",
+    "DaD",
+    "DDD"
+  ],
+  "key": {
+    "a": "adventurebackpack:adventure_backpack",
+    "E": "minecraft:emerald",
+    "D": "minecraft:diamond"
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "adventurebackpack:backpack_skin",
+    "cases": [
+      {
+        "when": "bat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/bat"
+        }
+      },
+      {
+        "when": "black",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/black"
+        }
+      },
+      {
+        "when": "blaze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/blaze"
+        }
+      },
+      {
+        "when": "blue",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/blue"
+        }
+      },
+      {
+        "when": "bookshelf",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/bookshelf"
+        }
+      },
+      {
+        "when": "brown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/brown"
+        }
+      },
+      {
+        "when": "brown_mushroom",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/brown_mushroom"
+        }
+      },
+      {
+        "when": "cactus",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/cactus"
+        }
+      },
+      {
+        "when": "cake",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/cake"
+        }
+      },
+      {
+        "when": "carrot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/carrot"
+        }
+      },
+      {
+        "when": "chest",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/chest"
+        }
+      },
+      {
+        "when": "chicken",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/chicken"
+        }
+      },
+      {
+        "when": "coal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/coal"
+        }
+      },
+      {
+        "when": "cookie",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/cookie"
+        }
+      },
+      {
+        "when": "cow",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/cow"
+        }
+      },
+      {
+        "when": "creeper",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/creeper"
+        }
+      },
+      {
+        "when": "cyan",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/cyan"
+        }
+      },
+      {
+        "when": "deluxe",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/deluxe"
+        }
+      },
+      {
+        "when": "diamond",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/diamond"
+        }
+      },
+      {
+        "when": "dragon",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/dragon"
+        }
+      },
+      {
+        "when": "egg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/egg"
+        }
+      },
+      {
+        "when": "electric",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/electric"
+        }
+      },
+      {
+        "when": "emerald",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/emerald"
+        }
+      },
+      {
+        "when": "end",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/end"
+        }
+      },
+      {
+        "when": "enderman",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/enderman"
+        }
+      },
+      {
+        "when": "ghast",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/ghast"
+        }
+      },
+      {
+        "when": "glowstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/glowstone"
+        }
+      },
+      {
+        "when": "gold",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/gold"
+        }
+      },
+      {
+        "when": "gray",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/gray"
+        }
+      },
+      {
+        "when": "green",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/green"
+        }
+      },
+      {
+        "when": "haybale",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/haybale"
+        }
+      },
+      {
+        "when": "horse",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/horse"
+        }
+      },
+      {
+        "when": "iron",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/iron"
+        }
+      },
+      {
+        "when": "iron_golem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/iron_golem"
+        }
+      },
+      {
+        "when": "lapis",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/lapis"
+        }
+      },
+      {
+        "when": "leather",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/leather"
+        }
+      },
+      {
+        "when": "light_blue",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/light_blue"
+        }
+      },
+      {
+        "when": "light_gray",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/light_gray"
+        }
+      },
+      {
+        "when": "lime",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/lime"
+        }
+      },
+      {
+        "when": "magenta",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/magenta"
+        }
+      },
+      {
+        "when": "magma_cube",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/magma_cube"
+        }
+      },
+      {
+        "when": "melon",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/melon"
+        }
+      },
+      {
+        "when": "modded_network",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/modded_network"
+        }
+      },
+      {
+        "when": "mooshroom",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/mooshroom"
+        }
+      },
+      {
+        "when": "nether",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/nether"
+        }
+      },
+      {
+        "when": "obsidian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/obsidian"
+        }
+      },
+      {
+        "when": "ocelot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/ocelot"
+        }
+      },
+      {
+        "when": "orange",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/orange"
+        }
+      },
+      {
+        "when": "overworld",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/overworld"
+        }
+      },
+      {
+        "when": "pig",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/pig"
+        }
+      },
+      {
+        "when": "pigman",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/pigman"
+        }
+      },
+      {
+        "when": "pink",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/pink"
+        }
+      },
+      {
+        "when": "pumpkin",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/pumpkin"
+        }
+      },
+      {
+        "when": "purple",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/purple"
+        }
+      },
+      {
+        "when": "quartz",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/quartz"
+        }
+      },
+      {
+        "when": "rainbow",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/rainbow"
+        }
+      },
+      {
+        "when": "red",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/red"
+        }
+      },
+      {
+        "when": "red_mushroom",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/red_mushroom"
+        }
+      },
+      {
+        "when": "redstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/redstone"
+        }
+      },
+      {
+        "when": "sandstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/sandstone"
+        }
+      },
+      {
+        "when": "sheep",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/sheep"
+        }
+      },
+      {
+        "when": "silverfish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/silverfish"
+        }
+      },
+      {
+        "when": "skeleton",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/skeleton"
+        }
+      },
+      {
+        "when": "slime",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/slime"
+        }
+      },
+      {
+        "when": "snow",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/snow"
+        }
+      },
+      {
+        "when": "spider",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/spider"
+        }
+      },
+      {
+        "when": "sponge",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/sponge"
+        }
+      },
+      {
+        "when": "squid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/squid"
+        }
+      },
+      {
+        "when": "sunflower",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/sunflower"
+        }
+      },
+      {
+        "when": "villager",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/villager"
+        }
+      },
+      {
+        "when": "white",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/white"
+        }
+      },
+      {
+        "when": "wither",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/wither"
+        }
+      },
+      {
+        "when": "wither_skeleton",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/wither_skeleton"
+        }
+      },
+      {
+        "when": "wolf",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/wolf"
+        }
+      },
+      {
+        "when": "yellow",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/yellow"
+        }
+      },
+      {
+        "when": "zombie",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/zombie"
+        }
+      },
+      {
+        "when": "new_year",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/new_year"
+        }
+      },
+      {
+        "when": "shuttle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/shuttle"
+        }
+      },
+      {
+        "when": "valentines",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/valentines"
+        }
+      },
+      {
+        "when": "patrick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/patrick"
+        }
+      },
+      {
+        "when": "fools",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/fools"
+        }
+      },
+      {
+        "when": "usa",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/usa"
+        }
+      },
+      {
+        "when": "bolivar",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/bolivar"
+        }
+      },
+      {
+        "when": "christmas",
+        "model": {
+          "type": "minecraft:model",
+          "model": "adventurebackpack:item/backpack/christmas"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "adventurebackpack:item/backpack/standard"
+    }
+  }
+}

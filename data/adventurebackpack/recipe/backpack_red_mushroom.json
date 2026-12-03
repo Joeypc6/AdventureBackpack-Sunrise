@@ -1,0 +1,13 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "red_mushroom",
+  "pattern": [
+    "XXX",
+    "XaX",
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:red_mushroom",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "minecraft:leather_boots",
+    "P": "minecraft:piston",
+    "S": "minecraft:slime_ball"
+  },
+  "pattern": [
+    " B ",
+    "PSP"
+  ],
+  "result": {
+    "id": "adventurebackpack:piston_boots"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "adventurebackpack:item/backpack/base_villager",
+  "textures": {
+    "skin": "adventurebackpack:item/backpack/iron_golem"
+  }
+}

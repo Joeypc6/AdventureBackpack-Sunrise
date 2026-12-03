@@ -1,0 +1,9 @@
+{
+ "type": "adventurebackpack:backpack_loot",
+ "condition": {
+  "type": "neoforge:loot_table_id",
+  "loot_table_id": "minecraft:chests/village/village_weaponsmith"
+ },
+ "skin": "iron_golem",
+ "chance": 0.11
+}

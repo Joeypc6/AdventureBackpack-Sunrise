@@ -1,0 +1,122 @@
+{
+ "template": "minecraft:white_wool",
+ "properties": {
+  "hardness": 1.0,
+  "explosion_resistance": 2000.0,
+  "sounds": "minecraft:white_wool",
+  "requires_tool": false,
+  "dynamic_light": true,
+  "occludes": false,
+  "render_shape": "ENTITYBLOCK_ANIMATED"
+ },
+ "state_properties": {
+  "facing": {
+   "type": "enum",
+   "values": [
+    "north",
+    "south",
+    "west",
+    "east"
+   ]
+  }
+ },
+ "default_state": {
+  "facing": "north"
+ },
+ "shapes": {
+  "properties": [
+   "facing"
+  ],
+  "values": {
+   "north": [
+    [
+     0.0,
+     0.0,
+     0.4,
+     1.0,
+     0.6,
+     0.6
+    ]
+   ],
+   "south": [
+    [
+     0.0,
+     0.0,
+     0.4,
+     1.0,
+     0.6,
+     0.6
+    ]
+   ],
+   "west": [
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.6,
+     0.6,
+     1.0
+    ]
+   ],
+   "east": [
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.6,
+     0.6,
+     1.0
+    ]
+   ]
+  }
+ },
+ "collision_shapes": {
+  "properties": [
+   "facing"
+  ],
+  "values": {
+   "north": [
+    [
+     0.0,
+     0.0,
+     0.4,
+     1.0,
+     0.6,
+     0.6
+    ]
+   ],
+   "south": [
+    [
+     0.0,
+     0.0,
+     0.4,
+     1.0,
+     0.6,
+     0.6
+    ]
+   ],
+   "west": [
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.6,
+     0.6,
+     1.0
+    ]
+   ],
+   "east": [
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.6,
+     0.6,
+     1.0
+    ]
+   ]
+  }
+ },
+ "item": false,
+ "pick_item": "adventurebackpack:adventure_backpack"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "minecraft:bow",
+    "A": "minecraft:arrow",
+    "S": "minecraft:stick",
+    "W": "#minecraft:planks"
+  },
+  "pattern": [
+    "BA ",
+    "SW "
+  ],
+  "result": {
+    "id": "adventurebackpack:clockwork_crossbow"
+  }
+}

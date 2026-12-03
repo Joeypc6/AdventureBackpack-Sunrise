@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "facing=south,part=head": {
+   "model": "adventurebackpack:block/sleeping_bag_head"
+  },
+  "facing=south,part=foot": {
+   "model": "adventurebackpack:block/sleeping_bag_feet"
+  },
+  "facing=west,part=head": {
+   "model": "adventurebackpack:block/sleeping_bag_head",
+   "y": 90
+  },
+  "facing=west,part=foot": {
+   "model": "adventurebackpack:block/sleeping_bag_feet",
+   "y": 90
+  },
+  "facing=north,part=head": {
+   "model": "adventurebackpack:block/sleeping_bag_head",
+   "y": 180
+  },
+  "facing=north,part=foot": {
+   "model": "adventurebackpack:block/sleeping_bag_feet",
+   "y": 180
+  },
+  "facing=east,part=head": {
+   "model": "adventurebackpack:block/sleeping_bag_head",
+   "y": 270
+  },
+  "facing=east,part=foot": {
+   "model": "adventurebackpack:block/sleeping_bag_feet",
+   "y": 270
+  }
+ }
+}

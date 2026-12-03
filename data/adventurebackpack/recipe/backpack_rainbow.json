@@ -1,0 +1,20 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "rainbow",
+  "pattern": [
+    "RCP",
+    "OaB",
+    "YGF"
+  ],
+  "key": {
+    "R": "minecraft:red_dye",
+    "O": "minecraft:orange_dye",
+    "Y": "minecraft:yellow_dye",
+    "G": "minecraft:lime_dye",
+    "F": "minecraft:cyan_dye",
+    "B": "minecraft:blue_dye",
+    "P": "minecraft:purple_dye",
+    "C": "minecraft:music_disc_cat",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

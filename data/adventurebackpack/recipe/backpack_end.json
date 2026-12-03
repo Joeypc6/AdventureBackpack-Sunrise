@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "end",
+  "pattern": [
+    "eEe",
+    "EaE",
+    "eEe"
+  ],
+  "key": {
+    "E": "minecraft:end_stone",
+    "e": "minecraft:ender_eye",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

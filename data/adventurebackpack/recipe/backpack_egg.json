@@ -1,0 +1,13 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "egg",
+  "pattern": [
+    "XXX",
+    "XaX",
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:egg",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

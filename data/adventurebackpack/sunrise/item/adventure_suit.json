@@ -1,0 +1,27 @@
+{
+ "template": "minecraft:leather_chestplate",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:max_damage": 150,
+  "minecraft:enchantable": {
+   "value": 12
+  },
+  "minecraft:repairable": {
+   "items": "minecraft:leather"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "amount": 5.0,
+    "id": "minecraft:armor.chestplate",
+    "operation": "add_value",
+    "slot": "chest"
+   }
+  ],
+  "minecraft:equippable": {
+   "slot": "chest",
+   "equip_sound": "minecraft:item.armor.equip_leather",
+   "asset_id": "adventurebackpack:adventure_suit"
+  }
+ }
+}

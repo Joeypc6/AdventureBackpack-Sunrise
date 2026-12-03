@@ -1,0 +1,9 @@
+{
+ "type": "adventurebackpack:machete_shear",
+ "condition": {
+  "type": "minecraft:match_tool",
+  "predicate": {
+   "items": "adventurebackpack:machete"
+  }
+ }
+}

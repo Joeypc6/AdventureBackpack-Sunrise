@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "sheep",
+  "pattern": [
+    "WPW",
+    "WaW",
+    "WWW"
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "P": "minecraft:pink_wool",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

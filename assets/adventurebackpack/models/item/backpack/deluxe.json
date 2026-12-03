@@ -1,0 +1,6 @@
+{
+  "parent": "adventurebackpack:item/backpack/base",
+  "textures": {
+    "skin": "adventurebackpack:item/backpack/deluxe"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "bookshelf",
+  "pattern": [
+    "B B",
+    "BaB",
+    "bbb"
+  ],
+  "key": {
+    "B": "minecraft:bookshelf",
+    "a": "adventurebackpack:adventure_backpack",
+    "b": "minecraft:book"
+  }
+}

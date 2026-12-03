@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "silverfish",
+  "pattern": [
+    "CGC",
+    "CaC",
+    "CGC"
+  ],
+  "key": {
+    "a": "adventurebackpack:adventure_backpack",
+    "G": "minecraft:light_gray_wool",
+    "C": "minecraft:cracked_stone_bricks"
+  }
+}

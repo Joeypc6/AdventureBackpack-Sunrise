@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "squid",
+  "pattern": [
+    "BIB",
+    "IaI",
+    "BIB"
+  ],
+  "key": {
+    "a": "adventurebackpack:adventure_backpack",
+    "B": "minecraft:blue_wool",
+    "I": "minecraft:ink_sac"
+  }
+}

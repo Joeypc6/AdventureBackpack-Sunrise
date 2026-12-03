@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "horse",
+  "pattern": [
+    "LSL",
+    "XaX",
+    "LXL"
+  ],
+  "key": {
+    "L": "minecraft:leather",
+    "S": "minecraft:saddle",
+    "X": "minecraft:hay_block",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

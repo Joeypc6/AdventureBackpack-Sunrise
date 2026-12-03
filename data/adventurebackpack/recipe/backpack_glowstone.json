@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "glowstone",
+  "pattern": [
+    "GgG",
+    "GaG",
+    "GgG"
+  ],
+  "key": {
+    "G": "minecraft:glowstone",
+    "g": "minecraft:glowstone_dust",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

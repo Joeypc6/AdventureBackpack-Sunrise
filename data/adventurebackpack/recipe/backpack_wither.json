@@ -1,0 +1,16 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "wither",
+  "pattern": [
+    "SSS",
+    "sas",
+    "NsD"
+  ],
+  "key": {
+    "S": "minecraft:wither_skeleton_skull",
+    "s": "minecraft:soul_sand",
+    "N": "minecraft:nether_star",
+    "D": "minecraft:diamond",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

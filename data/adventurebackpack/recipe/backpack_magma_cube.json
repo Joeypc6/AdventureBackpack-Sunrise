@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "magma_cube",
+  "pattern": [
+    "MLM",
+    "MaM",
+    "MLM"
+  ],
+  "key": {
+    "M": "minecraft:magma_cream",
+    "a": "adventurebackpack:adventure_backpack",
+    "L": "minecraft:lava_bucket"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "pumpkin",
+  "pattern": [
+    "PPP",
+    "PaP",
+    "PsP"
+  ],
+  "key": {
+    "P": "minecraft:pumpkin",
+    "a": "adventurebackpack:adventure_backpack",
+    "s": "minecraft:pumpkin_seeds"
+  }
+}

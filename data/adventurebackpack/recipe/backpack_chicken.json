@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "chicken",
+  "pattern": [
+    "FnF",
+    "FaF",
+    "nEn"
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "n": "minecraft:gold_nugget",
+    "a": "adventurebackpack:adventure_backpack",
+    "E": "minecraft:egg"
+  }
+}

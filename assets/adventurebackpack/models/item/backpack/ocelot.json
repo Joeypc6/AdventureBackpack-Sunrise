@@ -1,0 +1,6 @@
+{
+  "parent": "adventurebackpack:item/backpack/base_ocelot",
+  "textures": {
+    "skin": "adventurebackpack:item/backpack/ocelot"
+  }
+}

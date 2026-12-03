@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "emerald",
+  "pattern": [
+    "GEG",
+    "GaG",
+    "eGe"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "E": "minecraft:emerald_block",
+    "a": "adventurebackpack:adventure_backpack",
+    "e": "minecraft:emerald"
+  }
+}

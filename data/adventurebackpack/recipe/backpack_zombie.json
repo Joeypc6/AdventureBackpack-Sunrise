@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "zombie",
+  "pattern": [
+    "FSF",
+    "FaF",
+    "FFF"
+  ],
+  "key": {
+    "F": "minecraft:rotten_flesh",
+    "S": "minecraft:zombie_head",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

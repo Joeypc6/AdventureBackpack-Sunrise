@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "particle": "adventurebackpack:block/sleeping_bag_feet_top",
+  "top": "adventurebackpack:block/sleeping_bag_feet_top",
+  "side": "adventurebackpack:block/sleeping_bag_feet_side",
+  "end": "adventurebackpack:block/sleeping_bag_feet_end",
+  "bottom": "minecraft:block/oak_planks"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    1.6,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#bottom",
+     "cullface": "down"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#top"
+    },
+    "east": {
+     "uv": [
+      0,
+      14.4,
+      16,
+      16
+     ],
+     "texture": "#side",
+     "cullface": "east"
+    },
+    "west": {
+     "uv": [
+      16,
+      14.4,
+      0,
+      16
+     ],
+     "texture": "#side",
+     "cullface": "west"
+    },
+    "north": {
+     "uv": [
+      0,
+      14.4,
+      16,
+      16
+     ],
+     "texture": "#end",
+     "cullface": "north"
+    }
+   }
+  }
+ ]
+}

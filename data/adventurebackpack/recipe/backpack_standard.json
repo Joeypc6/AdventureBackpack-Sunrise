@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "minecraft:leather",
+    "G": "minecraft:gold_ingot",
+    "T": "adventurebackpack:backpack_tank",
+    "S": "adventurebackpack:sleeping_bag",
+    "C": "minecraft:chest"
+  },
+  "pattern": [
+    "LGL",
+    "TCT",
+    "LSL"
+  ],
+  "result": {
+    "id": "adventurebackpack:adventure_backpack"
+  }
+}

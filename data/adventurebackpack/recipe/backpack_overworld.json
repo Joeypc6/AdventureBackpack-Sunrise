@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "overworld",
+  "pattern": [
+    "BBB",
+    "GaG",
+    "CCC"
+  ],
+  "key": {
+    "B": "minecraft:light_blue_wool",
+    "G": "minecraft:grass_block",
+    "a": "adventurebackpack:adventure_backpack",
+    "C": "minecraft:cobblestone"
+  }
+}

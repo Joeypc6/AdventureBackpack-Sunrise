@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "chest",
+  "pattern": [
+    "CWC",
+    "WaW",
+    "CWC"
+  ],
+  "key": {
+    "C": "minecraft:chest",
+    "W": "#minecraft:planks",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

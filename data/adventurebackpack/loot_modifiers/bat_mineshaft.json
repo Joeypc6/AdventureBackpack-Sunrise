@@ -1,0 +1,9 @@
+{
+ "type": "adventurebackpack:backpack_loot",
+ "condition": {
+  "type": "neoforge:loot_table_id",
+  "loot_table_id": "minecraft:chests/abandoned_mineshaft"
+ },
+ "skin": "bat",
+ "chance": 0.4
+}

@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "melon",
+  "pattern": [
+    "mMm",
+    "mam",
+    "msm"
+  ],
+  "key": {
+    "m": "minecraft:melon_slice",
+    "M": "minecraft:melon",
+    "a": "adventurebackpack:adventure_backpack",
+    "s": "minecraft:melon_seeds"
+  }
+}

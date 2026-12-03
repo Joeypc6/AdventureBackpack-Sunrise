@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "gold",
+  "pattern": [
+    "FGF",
+    "FaF",
+    "gFg"
+  ],
+  "key": {
+    "F": "minecraft:glass",
+    "G": "minecraft:gold_block",
+    "a": "adventurebackpack:adventure_backpack",
+    "g": "minecraft:gold_ingot"
+  }
+}

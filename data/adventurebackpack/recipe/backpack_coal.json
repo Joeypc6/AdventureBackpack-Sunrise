@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "coal",
+  "pattern": [
+    "cCc",
+    "CaC",
+    "ccc"
+  ],
+  "key": {
+    "c": "minecraft:coal",
+    "C": "minecraft:coal_block",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

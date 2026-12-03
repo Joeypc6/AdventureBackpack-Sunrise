@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glass",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "GIG",
+    "GGG",
+    "GIG"
+  ],
+  "result": {
+    "id": "adventurebackpack:backpack_tank"
+  }
+}

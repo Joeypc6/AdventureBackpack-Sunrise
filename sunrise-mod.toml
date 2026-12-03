@@ -1,0 +1,17 @@
+id = "adventurebackpack"
+name = "Adventure Backpack"
+version = "1.0.0"
+description = "Adventure Backpack 2 (GTNH fork) for Sunrise: 77 backpack skins with two fluid tanks, tool slots and a crafting grid, worn on your back with special abilities, plus the copter pack, coal jetpack, hose, machete, sleeping bag and campfire."
+authors = ["Sunrise port: Joeypc6", "Darkona", "GT: New Horizons"]
+side = "both"
+license = "LGPL-3.0"
+credits = "Sunrise port by Joeypc6, based on Adventure Backpack 2 by Darkona (GTNewHorizons/AdventureBackpack2, LGPL-3.0)."
+
+[dependencies]
+guideme = { version = "^0.1", optional = true }
+
+[native]
+game = "26.3"
+# Pinned to Sunrise Dev 2026-12-02 (814d486).
+sunrise = "814d486a73389a36d02a4e5b1e04e43edd13a439"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

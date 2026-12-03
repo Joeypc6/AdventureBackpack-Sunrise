@@ -1,0 +1,16 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "skeleton",
+  "pattern": [
+    "BSB",
+    "bab",
+    "BAB"
+  ],
+  "key": {
+    "B": "minecraft:bone",
+    "S": "minecraft:skeleton_skull",
+    "b": "minecraft:bow",
+    "A": "minecraft:arrow",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

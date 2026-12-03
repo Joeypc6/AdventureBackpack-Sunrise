@@ -1,0 +1,9 @@
+{
+ "model": {
+  "type": "minecraft:special",
+  "base": "adventurebackpack:item/adventure_hat",
+  "model": {
+   "type": "adventurebackpack:adventure_hat"
+  }
+ }
+}

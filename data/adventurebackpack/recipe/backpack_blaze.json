@@ -1,0 +1,16 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "blaze",
+  "pattern": [
+    "BFB",
+    "BaB",
+    "PLP"
+  ],
+  "key": {
+    "B": "minecraft:blaze_rod",
+    "F": "minecraft:fire_charge",
+    "a": "adventurebackpack:adventure_backpack",
+    "P": "minecraft:blaze_powder",
+    "L": "minecraft:lava_bucket"
+  }
+}

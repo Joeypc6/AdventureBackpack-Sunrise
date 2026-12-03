@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "#minecraft:planks",
+    "B": "adventurebackpack:copter_blades",
+    "T": "adventurebackpack:backpack_tank",
+    "E": "adventurebackpack:copter_engine",
+    "C": "minecraft:green_dye",
+    "D": "minecraft:diamond",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "WBW",
+    "TEI",
+    "CDI"
+  ],
+  "result": {
+    "id": "adventurebackpack:copter_pack"
+  }
+}

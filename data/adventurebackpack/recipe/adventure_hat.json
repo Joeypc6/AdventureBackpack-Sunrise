@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "n": "minecraft:gold_nugget",
+    "C": "minecraft:leather_helmet",
+    "L": "minecraft:leather"
+  },
+  "pattern": [
+    "nC ",
+    "LLL"
+  ],
+  "result": {
+    "id": "adventurebackpack:adventure_hat"
+  }
+}

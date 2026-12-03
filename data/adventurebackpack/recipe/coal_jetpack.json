@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "#minecraft:planks",
+    "G": "minecraft:gold_ingot",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:stone",
+    "F": "minecraft:furnace",
+    "T": "adventurebackpack:backpack_tank"
+  },
+  "pattern": [
+    "SWT",
+    "GIG",
+    "FWS"
+  ],
+  "result": {
+    "id": "adventurebackpack:coal_jetpack"
+  }
+}

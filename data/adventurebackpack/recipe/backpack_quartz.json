@@ -1,0 +1,18 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "quartz",
+  "pattern": [
+    "QqQ",
+    "qaq",
+    "QqQ"
+  ],
+  "key": {
+    "Q": [
+      "minecraft:quartz_block",
+      "minecraft:chiseled_quartz_block",
+      "minecraft:quartz_pillar"
+    ],
+    "q": "minecraft:quartz",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "dragon",
+  "pattern": [
+    "EDE",
+    "OaO",
+    "POP"
+  ],
+  "key": {
+    "E": "minecraft:end_stone",
+    "D": "minecraft:dragon_egg",
+    "O": "minecraft:obsidian",
+    "a": "adventurebackpack:adventure_backpack",
+    "P": "minecraft:ender_pearl"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "enderman",
+  "pattern": [
+    "PXP",
+    "XaX",
+    "PXP"
+  ],
+  "key": {
+    "X": "minecraft:black_wool",
+    "P": "minecraft:ender_pearl",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

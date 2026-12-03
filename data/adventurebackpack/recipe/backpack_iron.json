@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "iron",
+  "pattern": [
+    "GIG",
+    "GaG",
+    "iGi"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "I": "minecraft:iron_block",
+    "a": "adventurebackpack:adventure_backpack",
+    "i": "minecraft:iron_ingot"
+  }
+}

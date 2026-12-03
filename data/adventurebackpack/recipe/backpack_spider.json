@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "spider",
+  "pattern": [
+    "ESE",
+    "LaL",
+    "ESE"
+  ],
+  "key": {
+    "E": "minecraft:spider_eye",
+    "S": "minecraft:string",
+    "L": "minecraft:ladder",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

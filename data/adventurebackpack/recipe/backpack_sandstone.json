@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "sandstone",
+  "pattern": [
+    "CSC",
+    "SaS",
+    "CSC"
+  ],
+  "key": {
+    "S": "minecraft:sandstone",
+    "C": "minecraft:chiseled_sandstone",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

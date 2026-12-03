@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "adventurebackpack:hose_head",
+    "G": "minecraft:green_dye"
+  },
+  "pattern": [
+    "NGG",
+    "  G"
+  ],
+  "result": {
+    "id": "adventurebackpack:backpack_hose"
+  }
+}

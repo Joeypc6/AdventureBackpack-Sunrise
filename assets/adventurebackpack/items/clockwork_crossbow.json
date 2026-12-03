@@ -1,0 +1,9 @@
+{
+ "model": {
+  "type": "minecraft:special",
+  "base": "adventurebackpack:item/clockwork_crossbow",
+  "model": {
+   "type": "adventurebackpack:clockwork_crossbow"
+  }
+ }
+}

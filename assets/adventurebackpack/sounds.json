@@ -1,0 +1,20 @@
+{
+  "nyan": {
+    "sounds": [{ "name": "adventurebackpack:nyan", "stream": true }]
+  },
+  "helicopter3": {
+    "sounds": [{ "name": "adventurebackpack:helicopter3" }]
+  },
+  "crossbowshot": {
+    "sounds": [{ "name": "adventurebackpack:crossbowshot" }]
+  },
+  "s_jetpackon": {
+    "sounds": [{ "name": "adventurebackpack:s_jetpackon" }]
+  },
+  "s_boiling": {
+    "sounds": [{ "name": "adventurebackpack:s_boiling" }]
+  },
+  "s_background2": {
+    "sounds": [{ "name": "adventurebackpack:s_background2" }]
+  }
+}

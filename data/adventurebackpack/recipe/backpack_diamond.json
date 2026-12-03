@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "diamond",
+  "pattern": [
+    "GDG",
+    "GaG",
+    "GdG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "D": "minecraft:diamond_block",
+    "a": "adventurebackpack:adventure_backpack",
+    "d": "minecraft:diamond"
+  }
+}

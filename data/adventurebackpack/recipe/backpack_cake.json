@@ -1,0 +1,17 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "cake",
+  "pattern": [
+    "ECE",
+    "WaW",
+    "SmS"
+  ],
+  "key": {
+    "a": "adventurebackpack:adventure_backpack",
+    "E": "minecraft:egg",
+    "C": "minecraft:cake",
+    "W": "minecraft:wheat",
+    "S": "minecraft:sugar",
+    "m": "minecraft:milk_bucket"
+  }
+}

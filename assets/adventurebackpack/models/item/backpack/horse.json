@@ -1,0 +1,6 @@
+{
+  "parent": "adventurebackpack:item/backpack/base_pig",
+  "textures": {
+    "skin": "adventurebackpack:item/backpack/horse"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "#minecraft:wool",
+    "C": "#minecraft:wool_carpets"
+  },
+  "pattern": [
+    "  X",
+    "CCC"
+  ],
+  "result": {
+    "id": "adventurebackpack:sleeping_bag"
+  }
+}

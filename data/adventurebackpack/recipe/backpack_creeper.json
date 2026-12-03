@@ -1,0 +1,16 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "creeper",
+  "pattern": [
+    "GHG",
+    "GaG",
+    "TNT"
+  ],
+  "key": {
+    "G": "minecraft:gunpowder",
+    "H": "minecraft:creeper_head",
+    "a": "adventurebackpack:adventure_backpack",
+    "T": "minecraft:tnt",
+    "N": "minecraft:tnt"
+  }
+}

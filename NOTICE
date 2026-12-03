@@ -1,0 +1,6 @@
+Adventure Backpack for Sunrise is a port of Adventure Backpack 2 (GTNewHorizons/AdventureBackpack2), the Minecraft
+1.7.10 mod by Darkona, kept alive by the GT: New Horizons contributors. It is released under the GNU Lesser General
+Public License, version 3 (see LICENSE). The Rust code is a rewrite on Sunrise's mod API; the textures, models,
+sounds, recipes and language files are the original mod's. The W guide's pages are new to this port.
+
+Sunrise port by Joeypc6.

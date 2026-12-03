@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "ghast",
+  "pattern": [
+    "GFG",
+    "TaT",
+    "GTG"
+  ],
+  "key": {
+    "G": "minecraft:ghast_tear",
+    "F": "minecraft:fire_charge",
+    "T": "minecraft:gunpowder",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

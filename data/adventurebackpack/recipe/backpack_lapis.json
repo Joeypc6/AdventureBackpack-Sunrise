@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "lapis",
+  "pattern": [
+    "GLG",
+    "GaG",
+    "lGl"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "L": "minecraft:lapis_block",
+    "l": "minecraft:lapis_lazuli",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

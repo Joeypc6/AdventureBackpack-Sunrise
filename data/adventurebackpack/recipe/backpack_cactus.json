@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "cactus",
+  "pattern": [
+    "CGC",
+    "CaC",
+    "SSS"
+  ],
+  "key": {
+    "C": "minecraft:cactus",
+    "G": "minecraft:green_dye",
+    "a": "adventurebackpack:adventure_backpack",
+    "S": "#minecraft:sand"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "wolf",
+  "pattern": [
+    "BWB",
+    "WaW",
+    "BWB"
+  ],
+  "key": {
+    "B": "minecraft:bone",
+    "W": "minecraft:white_wool",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "cookie",
+  "pattern": [
+    "cCc",
+    "WaW",
+    "ccc"
+  ],
+  "key": {
+    "c": "minecraft:cookie",
+    "C": "minecraft:cocoa_beans",
+    "W": "minecraft:wheat",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

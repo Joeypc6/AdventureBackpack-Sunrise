@@ -1,0 +1,15 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "cow",
+  "pattern": [
+    "BLB",
+    "BaB",
+    "LML"
+  ],
+  "key": {
+    "B": "minecraft:beef",
+    "a": "adventurebackpack:adventure_backpack",
+    "L": "minecraft:leather",
+    "M": "minecraft:milk_bucket"
+  }
+}

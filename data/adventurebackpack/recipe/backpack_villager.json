@@ -1,0 +1,17 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "villager",
+  "pattern": [
+    "LGL",
+    "DaD",
+    "CEC"
+  ],
+  "key": {
+    "L": "minecraft:oak_log",
+    "G": "minecraft:glass",
+    "D": "minecraft:oak_door",
+    "a": "adventurebackpack:adventure_backpack",
+    "C": "minecraft:cobblestone",
+    "E": "minecraft:emerald_block"
+  }
+}

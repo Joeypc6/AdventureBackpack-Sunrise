@@ -1,0 +1,16 @@
+{
+  "type": "adventurebackpack:backpack_skin",
+  "skin": "nether",
+  "pattern": [
+    "QwQ",
+    "NaN",
+    "QLQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz",
+    "N": "minecraft:netherrack",
+    "w": "minecraft:nether_wart",
+    "L": "minecraft:lava_bucket",
+    "a": "adventurebackpack:adventure_backpack"
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "adventurebackpack:block_camp_fire",
+     "condition": {
+      "type": "minecraft:survives_explosion"
+     }
+    }
+   ]
+  }
+ ],
+ "random_sequence": "adventurebackpack:blocks/block_camp_fire"
+}
