@@ -6,10 +6,12 @@ Wearable backpacks with fluid tanks, crafting and special abilities.
 
 A native [Sunrise](https://playsunrise.net) port of Adventure Backpack 2 (GT: New Horizons fork). Alpha development
 source for Sunrise Dev 814d486: it builds and starts, but most gameplay is not yet tested in game. No downloadable
-release is available yet. In-game screenshots are pending.
+release is available yet.
 
 [Project page](https://joeypc6.github.io/AdventureBackpack-Sunrise/) · [Feature parity](PARITY.md) ·
 [Known issues](https://joeypc6.github.io/AdventureBackpack-Sunrise/#known-issues) · [Changelog](CHANGELOG.md)
+
+![Part of the backpack screen: storage slots, tool slots, crafting grid, tank gauges and sleeping bag button](docs/images/backpack-screen.png)
 
 ## What it adds
 

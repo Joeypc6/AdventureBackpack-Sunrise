@@ -23,3 +23,7 @@ authors = ["Joeypc6", "Darkona", "GT: New Horizons"]
 homepage = "https://github.com/Joeypc6/AdventureBackpack-Sunrise"
 issues = "https://github.com/Joeypc6/AdventureBackpack-Sunrise/issues"
 categories = ["storage"]
+
+[[screenshots]]
+path = "page/backpack-screen.png"
+caption = "Part of the backpack screen in game: storage, tool slots, crafting grid, tank gauges and the sleeping bag button."
