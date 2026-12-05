@@ -1,0 +1,25 @@
+summary = "Wearable backpacks with two fluid tanks, 77 skins, a copter pack and a coal jetpack."
+description = """
+Adventure Backpack: a backpack you wear or place, with storage, two fluid tanks, tool slots and a crafting grid.
+
+This alpha targets Sunrise Dev 814d486 (Minecraft 26.3). It builds, passes its 37 unit tests and starts in game, but most gameplay is not yet tested: its parity audit counts 13 of 191 features as the same as the original (7%). See `PARITY.md`.
+
+A port of [Adventure Backpack 2](https://github.com/GTNewHorizons/AdventureBackpack2) by Darkona and the GT: New Horizons contributors to [Sunrise](https://playsunrise.net), under LGPL-3.0. See `LICENSE` and `NOTICE`.
+
+What it adds:
+
+- Backpacks with 48 slots, two fluid tanks, two tool slots, a crafting grid and a sleeping bag, in 77 skins, several with abilities while worn.
+- The copter pack and the coal jetpack.
+- Hose, machete, clockwork crossbow, adventurer's gear, piston boots, inflatable boat and camp fire.
+- Optional: with the `guideme` library, W over an item opens its guide page (English).
+
+Known differences and gaps:
+
+- Performance is over budget: in matched Windows runs the mod added about 0.15 ms of client time per idle frame and 0.6 to 0.8 ms per server tick.
+- Translucent skins draw opaque, skin recipes do not appear in the recipe viewer, and there is no config file.
+- The full list is in `PARITY.md`.
+"""
+authors = ["Joeypc6", "Darkona", "GT: New Horizons"]
+homepage = "https://github.com/Joeypc6/AdventureBackpack-Sunrise"
+issues = "https://github.com/Joeypc6/AdventureBackpack-Sunrise/issues"
+categories = ["storage"]
