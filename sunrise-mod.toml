@@ -1,6 +1,6 @@
 id = "adventurebackpack"
 name = "Adventure Backpack"
-version = "1.0.0"
+version = "1.0.0-alpha.1"
 description = "Adventure Backpack 2 (GTNH fork) for Sunrise: 77 backpack skins with two fluid tanks, tool slots and a crafting grid, worn on your back with special abilities, plus the copter pack, coal jetpack, hose, machete, sleeping bag and campfire."
 authors = ["Sunrise port: Joeypc6", "Darkona", "GT: New Horizons"]
 side = "both"
